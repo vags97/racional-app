@@ -6,6 +6,10 @@
 npm install
 ```
 
+## Configure ENV
+- Copy .env.example to .env and fill the envs
+- VITE_BC_USER and VITE_BC_PASS are the credentials from https://si3.bcentral.cl/Siete/es/Siete/API?respuesta=
+
 ### Compile and Hot-Reload for Development
 
 ```sh

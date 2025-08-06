@@ -1,14 +1,15 @@
+
 export const firebaseConfig = {
-	apiKey: "AIzaSyArGiRgGd2MfE65_9sjE2QX49gt1sP0GmA",
+	apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
 	authDomain: "racional-exam.firebaseapp.com",
 	databaseURL: "<https://racional-exam.firebaseio.com>",
 	projectId: "racional-exam",
 	storageBucket: "racional-exam.appspot.com",
 	messagingSenderId: "669314004725",
-	appId: "1:669314004725:web:48bd14a97d7db43c91f7bc"
+	appId: import.meta.env.VITE_FIREBASE_APP_ID
 };
 
 export const bancoCentral = {
-	user: "vicente.gamboa97@gmail.com",
-	pass: "Vicenteg97"
+	user: import.meta.env.VITE_BC_USER,
+	pass: import.meta.env.VITE_BC_PASS
 }
